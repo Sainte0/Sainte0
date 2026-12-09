@@ -1,6 +1,6 @@
 ## Stefano Santo
 
-Desarrollador full stack. Construyo sistemas que usan empresas todos los días:
+Software Developer. Construyo sistemas que usan empresas todos los días:
 CRMs, campus virtuales, ecommerce y automatizaciones con IA.
 
 **Trabajo en**
